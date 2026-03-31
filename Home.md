@@ -14,20 +14,46 @@ It runs entirely on the Jetson — no cloud, no external services.
 
 ## Quick Navigation
 
-| Section | Description |
+### Getting Started
+| Page | Description |
 |---|---|
 | [Getting Started](Getting-Started) | Install and access the dashboard |
-| [Hardware](Hardware-Overview) | Supported devices and I2C configuration |
+| [HTTPS & Remote Access](HTTPS-Remote-Access) | SSL certificate, local and remote access |
+| [Two-Factor Authentication](Two-Factor-Authentication) | Enable 2FA with Google Authenticator |
+
+### Hardware
+| Page | Description |
+|---|---|
+| [Hardware Overview](Hardware-Overview) | Supported devices and I2C auto-detection |
 | [Camera Setup](Camera-Setup) | CSI IMX219 and USB camera configuration |
 | [Battery Monitor](Battery-Monitor) | INA219 sensor setup and readings |
 | [Motor Control](Motor-Control) | WaveShare JetBot motor control guide |
+| [Power Management](Power-Management) | Fan control, nvpmodel, jetson_clocks |
+
+### System
+| Page | Description |
+|---|---|
+| [Process Manager](Process-Manager) | View and kill host processes |
+| [Docker Manager](Docker-Manager) | Manage containers from the browser |
+| [Systemd Services](Systemd-Services) | Start, stop, enable host services |
+| [History & Metrics](History-Metrics) | SQLite database, charts 1H–30D |
 | [Alerts](Alerts) | Email and Telegram notifications |
 | [Task Scheduler](Task-Scheduler) | Automate commands on the Jetson host |
 | [Backup & Restore](Backup-and-Restore) | Protect your configuration |
-| [Release & Deploy](Release-and-Deploy) | Developer workflow |
+
+### Robot
+| Page | Description |
+|---|---|
+| [ROS2 Monitor](ROS2-Monitor) | Monitor ROS2 nodes and topics |
+
+### Development
+| Page | Description |
+|---|---|
 | [Architecture](Architecture) | How the system works internally |
-| [Troubleshooting](Troubleshooting) | Common issues and fixes |
+| [Release & Deploy](Release-and-Deploy) | Developer workflow |
+| [Contributing](Contributing) | How to contribute to the project |
 | [Compatibility](Compatibility) | JetPack versions and known limitations |
+| [Troubleshooting](Troubleshooting) | Common issues and fixes |
 
 ---
 
