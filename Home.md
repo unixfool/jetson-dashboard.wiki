@@ -45,6 +45,7 @@ It runs entirely on the Jetson — no cloud, no external services.
 | Page | Description |
 |---|---|
 | [ROS2 Monitor](ROS2-Monitor) | Monitor ROS2 nodes and topics |
+| [ML Workspace](ML-Workspace) | Train models, object detection, data analysis in jetson-ai container |
 
 ### Development
 | Page | Description |
